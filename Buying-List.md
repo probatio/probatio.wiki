@@ -7,8 +7,15 @@
 - [ ] Include links to amazon, aliexpress, datasheets, etc.
 - [ ] Link the 3d printed files needed for each part, estimate the amount of filament
 - [ ] Prioritize the materials needed to buy from external suppliers (spring, epoxy glue, magnets, pcbs, filament, etc.) and at the end put the 3D-models to print
+# Bill of Materials (BOM)
 
-# Bill of Materials
+## 1x3 Base
+- 3x PCB Base
+- 12x [Neodymium Magnet](https://www.aliexpress.com/item/32812691029.html) N50 Round Cylinder 12mm x 1.5mm
+- Ribbon Cable (x cm)
+- 3D Printed Parts  *TODO: Colocar link para as partes necessárias pra imprimir essa base*
+
+
 ## A Generic Block (no sensors)
 - 6x [Neodymium Magnet](https://www.aliexpress.com/item/32812691029.html) N50 Round Cylinder 12mm x 1.5mm
 - 8x Pogo Pins - Digi-Key Part Number: [ED9000-ND](https://www.digikey.ca/products/en?keywords=ED9000-ND) - Contact Spring Surface Mount Gold, Mill-Max Manufacturing Corp. (0900-0-15-20-76-14-11-0) 
