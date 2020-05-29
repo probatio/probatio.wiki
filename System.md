@@ -2,4 +2,7 @@
 |---------|---------|---------|---------|---------|---------|---------|
 
 # System Architecture
+%TODO: Atualizar essa arquitetura para M5Stick, OSC, Wifi da versão 1.0
 ![Probatio System Architecture](./images/probatio-architecture_squared.png)
+
+##
