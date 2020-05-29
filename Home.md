@@ -1,3 +1,4 @@
-Welcome to the probatio wiki!
+|[Overview](./Home)|[System](System)|[3D Printing](./3D-Printing)|[Make Circuit](./Make-circuit)|[Buying list](./Buying-list)|[Downloads](./Downloads)|[Troubleshooting](./Troubleshooting)|
+|---------|---------|---------|---------|---------|---------|---------|
 
-|[Overview](./Overview)|[System](System)|
+# PROBATIO
