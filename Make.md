@@ -13,6 +13,9 @@ Since it is a modular open-source kit, you can make a kit the way you want. Ther
 
 ### 1x3 Base
 The 1x3 Base can hold 3 blocks together. 
-To make it you first need to check what components you need to make it in the Buying List. 
+To make it you first need to:
+[ ] check what components you need to make it in the [Buying List](./Buying-List#1x3-base)
 
 ### 3x3 Base
+The 3x3 Base can hold 9 blocks together. 
+To make it you first need to check what components you need to make it in the [Buying List](./Buying-List#1x3-base)
