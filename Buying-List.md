@@ -3,6 +3,12 @@
 
 # Buying List
 
+TODO: Is it better to call Buying list or Bill of Materials?
+TODO: Reorganize the information in a table
+TODO: Include links to amazon, aliexpress, datasheets, etc.
+TODO: Link the 3d printed files needed for each part, estimate the amount of filament
+TODO: Prioritize the materials needed to buy from external suppliers (spring, epoxy glue, magnets, pcbs, filament, etc.) and at the end put the 3D-models to print
+
 # Bill of Materials
 ## A Generic Block (no sensors)
 - 6x [Neodymium Magnet](https://www.aliexpress.com/item/32812691029.html) N50 Round Cylinder 12mm x 1.5mm
