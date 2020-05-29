@@ -1,0 +1,4 @@
+|[Overview](./Home)|[System](System)|[3D Printing](./3D-Printing)|[Make Circuit](./Make-circuit)|[Buying List](./Buying-List)|[Downloads](./Downloads)|[Troubleshooting](./Troubleshooting)|
+|---------|---------|---------|---------|---------|---------|---------|
+
+# Troubleshooting
