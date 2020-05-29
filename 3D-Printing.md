@@ -2,3 +2,16 @@
 |---------|---------|---------|---------|---------|---------|---------|
 
 # 3D Printing
+
+## 3D Printer Settings
+
+## Calibration
+
+## Bases
+
+## Supports
+
+## Blocks
+
+
+
