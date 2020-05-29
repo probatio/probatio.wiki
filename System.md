@@ -2,3 +2,4 @@
 |---------|---------|---------|---------|---------|---------|---------|
 
 # System Architecture
+![Probatio System Architecture](./images/probatio-architecture_squared.png)
