@@ -14,12 +14,12 @@
 - 6x [Neodymium Magnet](https://www.aliexpress.com/item/32812691029.html) N50 Round Cylinder 12mm x 1.5mm
 - 8x Pogo Pins - Digi-Key Part Number: [ED9000-ND](https://www.digikey.ca/products/en?keywords=ED9000-ND) - Contact Spring Surface Mount Gold, Mill-Max Manufacturing Corp. (0900-0-15-20-76-14-11-0) 
 - 1x Arduino Pro Mini 5V 16MHz Atmega328
-- 2x Probatio PCB Pogo (https://github.com/probatio/probatio-pcb-pogo)
+- 2x [Probatio PCB Pogo](https://github.com/probatio/probatio-pcb-pogo)
 - Material for structure (MDF or Acrylic)
 - Wires for soldering
 ## Base with N horizontal slots by M vertical slots
 - Material for structure (MDF or Acrylic)
-- (NxM)x Probatio PCB Base (https://github.com/probatio/probatio-pcb-base)
+- (NxM)x [Probatio PCB Base](https://github.com/probatio/probatio-pcb-base)
 - 1x RJ12 Female Connector
 - Wires for soldering
 ## Block: Turntable, Crank
