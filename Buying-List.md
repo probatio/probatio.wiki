@@ -1,8 +1,7 @@
 |[Overview](./Home)|[System](System)|[3D Printing](./3D-Printing)|[Make Circuits](./Make-circuits)|[Buying List](./Buying-List)|[Downloads](./Downloads)|[Troubleshooting](./Troubleshooting)|
 |---------|---------|---------|---------|---------|---------|---------|
 
-# Buying List
-
+## TODOs for this page:
 - [ ] Is it better to call Buying list or Bill of Materials?
 - [ ] Reorganize the information in a table
 - [ ] Include links to amazon, aliexpress, datasheets, etc.
