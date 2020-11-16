@@ -3,6 +3,8 @@
 
 # 3D Printing
 
+You can download the STLs for Probatio blocks and bases in this repo: https://github.com/probatio/probatio-3dprinting/tree/master/v1.0
+
 ## 3D Printer Settings
 
 ## Calibration
