@@ -4,7 +4,7 @@ This style guide is a work in progress and not yet implemented across the projec
 
 - Never use spaces in directory or file names (it makes it easier if we ever need to write a shell script to automate something)
 
-### Option 1
+### Option 1 (currently implemented for STLs in probatio/probatio-3dprinting)
 
 - Use underscores as word-separators in filenames
 - Use dashes as word-separators in repository names
